@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pricing Plans - Burtina</title>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" 
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" 
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" 
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="pricing-section">
+    <h2>Choose Your Plan</h2>
+
+    <div class="toggle-container">
+      <!-- Monthly / Yearly Switch -->
+      <div class="billing-toggle">
+        <span>Monthly</span>
+        <label class="switch">
+          <input type="checkbox" id="billingSwitch">
+          <span class="slider"></span>
+        </label>
+        <span>Yearly <small>(Save 20%)</small></span>
+      </div>
+
+      <!-- Dark Mode Toggle -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <i class="fas fa-moon"></i>
+      </button>
+    </div>
+
+    <p class="subtitle">Simple, transparent pricing for everyone.</p>
+
+    <div class="pricing-cards">
+
+      <!-- Basic Plan -->
+      <div class="card basic" data-plan="basic">
+        <div class="selected-badge">Selected</div>
+        <h3>Basic</h3>
+        <div class="price">$0 <span>/ month</span></div>
+        <p class="tagline">Perfect for getting started</p>
+        
+        <ul class="features">
+          <li>5 Projects</li>
+          <li>Basic Support</li>
+          <li>1 User</li>
+          <li class="disabled">Advanced Analytics</li>
+        </ul>
+        
+        <button class="btn get-started" data-plan="basic">Get Started</button>
+      </div>
+
+      <!-- Pro Plan -->
+      <div class="card pro" data-plan="pro">
+        <div class="popular">Most Popular</div>
+        <div class="selected-badge">Selected</div>
+        <h3>Pro</h3>
+        <div class="price">$19 <span>/ month</span></div>
+        <p class="tagline">Best for growing teams</p>
+        
+        <ul class="features">
+          <li>Unlimited Projects</li>
+          <li>Priority Support</li>
+          <li>5 Users</li>
+          <li>Advanced Analytics</li>
+        </ul>
+        
+        <button class="btn get-started" data-plan="pro">Get Started</button>
+      </div>
+
+      <!-- Enterprise Plan -->
+      <div class="card enterprise" data-plan="enterprise">
+        <div class="selected-badge">Selected</div>
+        <h3>Enterprise</h3>
+        <div class="price">$99 <span>/ month</span></div>
+        <p class="tagline">For large organizations</p>
+        
+        <ul class="features">
+          <li>Unlimited Everything</li>
+          <li>24/7 Support</li>
+          <li>Unlimited Users</li>
+          <li>Custom Features</li>
+        </ul>
+        
+        <button class="btn get-started" data-plan="enterprise">Contact Us</button>
+      </div>
+
+    </div>
+
+    <!-- Currency Selector (only once) -->
+    <div class="currency-selector">
+      <span>Currency:</span>
+      <select id="currencySelect">
+        <option value="USD">USD ($)</option>
+        <option value="ETB">ETB (ብር)</option>
+      </select>
+    </div>
+  </section>
+
+  <!-- Modal (Sign-up / Contact form) -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="modal-plan-title">Sign up for Pro</h2>
+      <form id="signupForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit" class="btn">Create Account</button>
+      </form>
+      <div id="success-message" class="hidden">✅ Account created successfully!</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
